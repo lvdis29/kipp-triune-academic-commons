@@ -1,10 +1,4 @@
-# Refleksi Individu
-
-Nama / ID: [ISI]
-Peran utama dan pendukung: [ISI]
-Kontribusi terverifikasi (link PR/Issue): [ISI]
-Satu pengalaman komunikasi yang sulit dan adaptasi yang dilakukan: [ISI]
-Penggunaan dan verifikasi AI: [ISI]
-Masukan yang diterima, perubahan, dan pembelajaran: [ISI]
-Nilai bagi pengguna atau tim: [ISI]
-Komitmen pengembangan pribadi: [ISI]
+Kontribusi terverifikasi (link PR/Issue):
+- **Issue Pelacakan Tim 08:** Issue `#22` (`https://github.com/azral1962/kipp-triune-academic-commons/issues/22`) pada repositori resmi `kipp-triune-academic-commons`.
+- **Pull Request Indeks Topik & Learning Path Tim 08:** PR `#22` (`https://github.com/azral1962/kipp-triune-academic-commons/pull/22`, branch `tim-08/agent-package-coding-data` pada `lvdis29/kipp-triune-academic-commons`) yang menyunting `topics/04-coding-data/index.qmd` dan `learning-paths/04-coding-data.qmd` hingga berstatus `reviewed` setelah mendapat *Approve* dari *reviewer* Tim 09.
+- **Kontribusi Kolaboratif & Pengujian Lintas Tim:** Penyelarasan ruang integrasi Tim 08 pada `topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd` (`PR #21`), koordinasi integrasi PR anggota Tim 08 (`PR #29`, `PR #32`, `PR #33`), serta penyelesaian evaluasi uji pengguna `U02` (4 soal analisis visualisasi ilmiah) untuk artefak `K-V01` Tim 09.
